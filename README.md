@@ -11,7 +11,7 @@ Hier ist eine Liste mit allen von Beitragenden verwendeten Programmiersprachen u
 Here is a list of all programming languages used by the contributors and the days that were solved with them:
 
 | Day/Lang                 | Sprache |
-|--------------------------|------|--------|---|--------|------|---------|--------|--------|------|
+|--------------------------|------|
 | 01 - Dusty Shed     | ❌    | 
 
 ❌   = Keine Lösung / No solution,
