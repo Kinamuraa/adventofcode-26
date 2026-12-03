@@ -1,4 +1,4 @@
-# adventofcode-25
+# adventofcode-26
 
 Ein Sammel-Repository für [Advent of Code 2026](https://adventofcode.com/2026)-Lösungen von Mitgliedern der deutschen [DevCord](https://discord.gg/devcordde)-Discord-Community.
 
